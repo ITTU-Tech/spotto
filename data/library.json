@@ -1,0 +1,1102 @@
+{
+  "videos": [
+    {
+      "id": "cdc-parents",
+      "title": "Parents supporting children",
+      "src": "/videos/cdc-parents.mp4",
+      "page": "https://commons.wikimedia.org/wiki/File:ASL_Video_Series-_Parents_Supporting_Children.webm",
+      "credit": "Centers for Disease Control and Prevention, 2020",
+      "licence": "Public domain (US government work)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/13/ASL_Video_Series-_Parents_Supporting_Children.webm",
+      "model": "iris.5.gaze",
+      "job": "slrtx_733aa109be2342f19d0746edce86f0a2",
+      "confidence": 0.755028456588472,
+      "translatedAt": "2026-12-31T11:10:56.426Z",
+      "segments": [
+        {
+          "id": "seg_e07d5cc60f594153a7d64f73874d7cb8",
+          "start": 0.297,
+          "end": 2.244,
+          "text": "Parents support children."
+        },
+        {
+          "id": "seg_863029b11cfd4aabbfef6d9bbe5e1f47",
+          "start": 10.593,
+          "end": 25.212,
+          "text": "COVID-19: Children and youth respond differently to stress."
+        },
+        {
+          "id": "seg_c71deb4c92bd4f59b10b7a2c49eb7cf5",
+          "start": 26.301,
+          "end": 33.792,
+          "text": "When parents and caregivers are calm and confident, they are better able to support their children."
+        },
+        {
+          "id": "seg_51be8bb4c77e4943a28a0c1874a0c3c5",
+          "start": 35.442,
+          "end": 38.445,
+          "text": "Be positive with them."
+        },
+        {
+          "id": "seg_424bdc7bd8f2474582aaa7119b7a7b91",
+          "start": 42.867,
+          "end": 55.506,
+          "text": "If children are aware of the situation, they may feel upset or have strong feelings, especially if someone they know is sick, or when they hear the news about illness and deaths."
+        },
+        {
+          "id": "seg_8a39f581be7b424fb1af2aaa7afa55e9",
+          "start": 63.261,
+          "end": 68.112,
+          "text": "Children and youth do not respond to stress in the same ways."
+        },
+        {
+          "id": "seg_8a11b76a6f5a468eace3456c156ed291",
+          "start": 72.171,
+          "end": 75.834,
+          "text": "For example, a child may cry too much or cry a lot."
+        },
+        {
+          "id": "seg_f1609c216a8d41458067c70cdc3757d9",
+          "start": 79.695,
+          "end": 92.334,
+          "text": "They may have trouble with bed-wetting or toileting, they may have trouble sleeping, and they may worry about what's going on."
+        },
+        {
+          "id": "seg_f8840533b40f4e58b60f01268a80edd4",
+          "start": 96.525,
+          "end": 103.356,
+          "text": "They may not eat a healthy diet, not get enough sleep, or engage in risky behaviors."
+        },
+        {
+          "id": "seg_54f50cb7866e4487831a249ee2ac5e93",
+          "start": 113.355,
+          "end": 119.526,
+          "text": "Does your child avoid activities they used to enjoy or no longer want to play like they used to?"
+        },
+        {
+          "id": "seg_bb34f98b99bc44f6bd959a8f5461cf86",
+          "start": 124.542,
+          "end": 126.489,
+          "text": "How can you support them?"
+        },
+        {
+          "id": "seg_66db4be2c7354a768679295e4cb6790f",
+          "start": 130.053,
+          "end": 140.712,
+          "text": "It is important that you can discuss any questions or concerns about COVID-19, and explain the facts about COVID-19."
+        },
+        {
+          "id": "seg_1728350230ca490bb54db5863a47cc32",
+          "start": 141.867,
+          "end": 143.946,
+          "text": "You know what I mean?"
+        },
+        {
+          "id": "seg_4c81e3b064614def81d0686796d30d49",
+          "start": 145.794,
+          "end": 164.769,
+          "text": "It's okay to feel upset and stressed, but there are things you can do to take care of yourself and learn from your parents."
+        },
+        {
+          "id": "seg_2e51b86191e64aa684eee74150a88755",
+          "start": 168.036,
+          "end": 183.579,
+          "text": "It may be helpful to limit the amount of time your child spends watching the news on TV, scrolling through social media, or texting, as these activities can lead to feelings of anxiety and overwhelm."
+        },
+        {
+          "id": "seg_72b6b7cfde7245b3a5928b05f615b4cb",
+          "start": 192.72,
+          "end": 197.307,
+          "text": "Try to keep a regular routine at home."
+        },
+        {
+          "id": "seg_d72d3e324fb5476e81c03a967a8399c0",
+          "start": 198.264,
+          "end": 202.851,
+          "text": "Stick to the same schedule each day, with consistent times for waking up, meals, and bedtime."
+        },
+        {
+          "id": "seg_e5b7a18d4ac7495ab1a30ace2e31e293",
+          "start": 204.798,
+          "end": 217.833,
+          "text": "Try to schedule activities for learning, reading, writing, and fun activities that the whole family can do together."
+        },
+        {
+          "id": "seg_f18329a725f844ef88bbea8ddecd0a85",
+          "start": 219.648,
+          "end": 229.515,
+          "text": "Your role as a parent is to model healthy habits for your child, such as getting adequate sleep, exercising, and eating healthy foods."
+        },
+        {
+          "id": "seg_f3206aae64f14ea6ab3326451729de72",
+          "start": 231.891,
+          "end": 240.042,
+          "text": "Family members can encourage each other to connect with grandparents, aunts, and uncles through video conferencing."
+        },
+        {
+          "id": "seg_6d8a251c1bf84969897d46aca59070e2",
+          "start": 243.606,
+          "end": 254.727,
+          "text": "If you want to learn more about how to talk with your children, you can visit the CDC website at cdc.gov."
+        }
+      ],
+      "captions": false,
+      "seconds": 263,
+      "sound": false
+    },
+    {
+      "id": "usda-ecoli",
+      "title": "What is E. coli?",
+      "src": "/videos/usda-ecoli.mp4",
+      "page": "https://commons.wikimedia.org/wiki/File:(ASL)_-_What_is_E._coli.webm",
+      "credit": "USDA Food Safety and Inspection Service, 2011",
+      "licence": "Public domain (US government work)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/%28ASL%29_-_What_is_E._coli.webm",
+      "model": "iris.5.gaze",
+      "job": "slrtx_54218e374da84dc9a48e6535e0abe803",
+      "confidence": 0.7774373940967398,
+      "translatedAt": "2026-12-31T11:06:58.602Z",
+      "segments": [
+        {
+          "id": "seg_e347ae9e6c784e73a3f7b48577af9100",
+          "start": 5.544,
+          "end": 6.435,
+          "text": "Hello!"
+        },
+        {
+          "id": "seg_73c3ed1a68024c8aa84343302cf2409c",
+          "start": 6.6,
+          "end": 15.807,
+          "text": "Welcome to the USDA's Food Safety and Inspection Service ASL video program, Food Safety at Home."
+        },
+        {
+          "id": "seg_b914e7a1636045a1b6a24347647687a1",
+          "start": 15.972,
+          "end": 22.935,
+          "text": "Here we will discuss different topics related to the safe preparation of meat, chicken, and other foods."
+        },
+        {
+          "id": "seg_7479837f989d445d9e50360f567e37fb",
+          "start": 28.578,
+          "end": 42.537,
+          "text": "E. coli is short for Escherichia coli, a bacterium found in the intestines of both animals and people."
+        },
+        {
+          "id": "seg_2adc42acc7a44aa39bd23916c533c0f3",
+          "start": 43.098,
+          "end": 47.817,
+          "text": "There are more than 100 different types of E. coli, and some of them are very dangerous."
+        },
+        {
+          "id": "seg_2002f3de7c8a4bb2959acb44c6918cb5",
+          "start": 49.962,
+          "end": 69.201,
+          "text": "E. coli O157:H7 is a dangerous bacterium that can cause bloody diarrhea, dehydration, and hemolytic uremic syndrome (HUS)."
+        },
+        {
+          "id": "seg_bf7991d8a34f44f0ba89901ff26b52d7",
+          "start": 69.828,
+          "end": 73.491,
+          "text": "HUS is a disease that destroys red blood cells."
+        },
+        {
+          "id": "seg_55c0703a2c4d4d26b7c90bcb32ae64e5",
+          "start": 73.656,
+          "end": 80.223,
+          "text": "Children who get HUS can suffer sudden, severe kidney failure."
+        },
+        {
+          "id": "seg_3d7449b0ffd24c35843592903fe02a17",
+          "start": 83.16,
+          "end": 99.099,
+          "text": "Women, children, babies, older adults, people with HIV, and people undergoing chemotherapy have weakened immune systems and can easily be affected by E. coli O157:H7."
+        },
+        {
+          "id": "seg_eed610e3a9fa4bd7af9b40498f0c85d0",
+          "start": 110.451,
+          "end": 127.842,
+          "text": "Also, unpasteurized milk, juice, dried cured sausages, and raw vegetables such as spinach can be contaminated with E. coli."
+        },
+        {
+          "id": "seg_7ce96424c5b34425891ab3e75e875d03",
+          "start": 130.284,
+          "end": 135.399,
+          "text": "It's important to clean, separate, cook, and chill."
+        },
+        {
+          "id": "seg_211303dd4f61494a8eb20b896f95a451",
+          "start": 136.356,
+          "end": 149.127,
+          "text": "First, clean: wash your hands, dishes, spoons, and forks with hot water and soap."
+        },
+        {
+          "id": "seg_51483fc18ff24c0d8f3b3ac61262e5af",
+          "start": 149.424,
+          "end": 150.843,
+          "text": "Wash the counters too."
+        },
+        {
+          "id": "seg_c3263814f8f04e30b29cbe42ed135315",
+          "start": 151.569,
+          "end": 160.644,
+          "text": "Wash surfaces and utensils that touch raw meat and poultry juices with hot water and soap."
+        },
+        {
+          "id": "seg_51926712f92d44dc90c94bc750578651",
+          "start": 161.601,
+          "end": 170.808,
+          "text": "Keep raw meat, poultry, and fish separate from other foods."
+        },
+        {
+          "id": "seg_7e8a5e3094884b9fa853fce7f1134e5e",
+          "start": 170.907,
+          "end": 192.555,
+          "text": "Cooking: Keep in mind that any ground beef must be cooked to an internal temperature of 160°F (71°C) for it to be safe to eat. Use a food thermometer to know it is fully cooked, because food changes color, right?"
+        },
+        {
+          "id": "seg_925a19f31dd34e12a1a61b6dac0dff98",
+          "start": 193.083,
+          "end": 215.49,
+          "text": "Follow the 2-hour rule. If food is left out at room temperature for more than 2 hours, throw it away. Meat, fish, and poultry should be cooked to a safe internal temperature of 160°F."
+        },
+        {
+          "id": "seg_ea3d76653ab4473388cd097822cb52cd",
+          "start": 216.15,
+          "end": 218.889,
+          "text": "Always be food safe."
+        },
+        {
+          "id": "seg_651665a68ee24395845f7ef5f78a1623",
+          "start": 219.186,
+          "end": 224.301,
+          "text": "Follow these four steps: Clean, Separate, Cook, and Chill."
+        },
+        {
+          "id": "seg_79c72e2f75c94cb7acf9b65638292c8c",
+          "start": 228.69,
+          "end": 247.599,
+          "text": "For more information about this program, please visit the FSIS website at www.fsis.usda.gov. If you have questions about food safety, type \"Ask Karen\" in the search box."
+        },
+        {
+          "id": "seg_d7faf0fa5d854a11b4602b99937731b8",
+          "start": 247.599,
+          "end": 263.043,
+          "text": "Our virtual representative, AskKaren.gov, is available for live chat from 10 a.m. to 4 p.m., Monday through Friday, but not on federal holidays."
+        },
+        {
+          "id": "seg_3a661cb9081d4eeeb99bc4fc45d2a3b2",
+          "start": 263.043,
+          "end": 280.302,
+          "text": "If you have any questions, please call us at 1-888-674-6854. Thank you for your interest. If you have any comments, please send an email to sign.fsis@usda.gov."
+        }
+      ],
+      "captions": true,
+      "seconds": 285,
+      "sound": true
+    },
+    {
+      "id": "usda-campylobacter",
+      "title": "Campylobacter",
+      "src": "/videos/usda-campylobacter.mp4",
+      "page": "https://commons.wikimedia.org/wiki/File:(ASL)_-_Campylobacter_2011.webm",
+      "credit": "USDA Food Safety and Inspection Service, 2011",
+      "licence": "Public domain (US government work)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%28ASL%29_-_Campylobacter_2011.webm",
+      "model": "iris.5.gaze",
+      "job": "slrtx_c9b962aa846a4dda991e458c7c23f5b9",
+      "confidence": 0.6314174847255587,
+      "translatedAt": "2026-12-31T11:01:22.196Z",
+      "segments": [
+        {
+          "id": "seg_d1eaa37524c74905a696736b88eb0e2d",
+          "start": 5.247,
+          "end": 23.595,
+          "text": "Hello, welcome to the USDA's Food Safety and Inspection Service ASL video chat program, \"Food Safety at Home.\" Here we will discuss topics related to safely preparing meats, chicken, and other foods."
+        },
+        {
+          "id": "seg_b6f5e80d92af4ccd925e517bb5929b40",
+          "start": 24.948,
+          "end": 39.303,
+          "text": "Campylobacter is the second most common cause of foodborne illness in the United States, and it is the most common cause of bacterial diarrhea in humans."
+        },
+        {
+          "id": "seg_8a67569aef214b15a106f8b2b04e113f",
+          "start": 44.451,
+          "end": 64.614,
+          "text": "Campylobacter jejuni is a bacterium that can be found in the intestines of both people and animals, and animals often carry it without appearing sick."
+        },
+        {
+          "id": "seg_639e52b5e936437595e7137315127811",
+          "start": 67.155,
+          "end": 73.59,
+          "text": "Campylobacter infections are called campylobacteriosis."
+        },
+        {
+          "id": "seg_68cb4d2756cf4904b87b243eda5ffa71",
+          "start": 74.019,
+          "end": 82.698,
+          "text": "People can get infected by drinking unpasteurized milk, eating undercooked meat or chicken, or consuming contaminated food and water."
+        },
+        {
+          "id": "seg_20e4c3b0551346418d8a475d2dcb69fa",
+          "start": 87.945,
+          "end": 106.788,
+          "text": "You may start to feel sick 2 to 10 days after you swallow the bacteria. Symptoms include fever, stomach cramps, and diarrhea, which is sometimes bloody. If the diarrhea is severe, a doctor may sometimes prescribe antibiotics."
+        },
+        {
+          "id": "seg_129f01b55711459ca842f2b9f1b86042",
+          "start": 107.151,
+          "end": 114.114,
+          "text": "Most people who get campylobacteriosis recover fully within 2 to 5 days."
+        },
+        {
+          "id": "seg_1b4201bbeabf4b86bdd0b16aace96186",
+          "start": 114.279,
+          "end": 118.206,
+          "text": "Sometimes people develop serious infections, and some can die."
+        },
+        {
+          "id": "seg_ae4268ee578549e8a11715eed619f839",
+          "start": 118.371,
+          "end": 119.922,
+          "text": "About 124 people die from it every year."
+        },
+        {
+          "id": "seg_e59a888ffabb45f2a810dfa8c85b9220",
+          "start": 122.826,
+          "end": 141.768,
+          "text": "Campylobacter can also cause meningitis, urinary tract infections, and reactive arthritis, and rarely Guillain-Barré syndrome."
+        },
+        {
+          "id": "seg_c005202669084b5faf17db553134b869",
+          "start": 142.428,
+          "end": 148.071,
+          "text": "Protect yourself and your family from campylobacteriosis."
+        },
+        {
+          "id": "seg_40385398e821445481a653d463f11133",
+          "start": 148.764,
+          "end": 152.823,
+          "text": "It's important to clean, separate, cook, and chill."
+        },
+        {
+          "id": "seg_92d85b15aeb24d37b5842f145057e414",
+          "start": 152.988,
+          "end": 153.879,
+          "text": "Remember to be food safe."
+        },
+        {
+          "id": "seg_92505be2aabb4f088fe22911446f8c8c",
+          "start": 161.502,
+          "end": 177.672,
+          "text": "For more information about this program, please visit the FSIS website at www.fsis.usda.gov."
+        },
+        {
+          "id": "seg_2a5b3c02a28141e3be457e79d8b97935",
+          "start": 177.672,
+          "end": 199.287,
+          "text": "Ask Karen, our virtual representative, is available by live chat at AskKaren.gov from 10 a.m. to 4 p.m. Eastern time, Monday through Friday, except federal holidays. You can also call the free USDA Meat and Poultry Hotline at 1-888-674-6854."
+        },
+        {
+          "id": "seg_43cb41c6cd9a4575a281d91826bce524",
+          "start": 199.584,
+          "end": 200.871,
+          "text": "674-6854."
+        },
+        {
+          "id": "seg_3565c04a3e2642ca87d39c108e746579",
+          "start": 201.036,
+          "end": 201.531,
+          "text": "Thank you for watching."
+        },
+        {
+          "id": "seg_014f5ccae6bf43ee979aadc9060477c6",
+          "start": 201.828,
+          "end": 208.791,
+          "text": "If you have questions, please send an email to SignFSIS."
+        }
+      ],
+      "captions": true,
+      "seconds": 217,
+      "sound": true
+    },
+    {
+      "id": "usda-microwave",
+      "title": "Microwaving convenience foods",
+      "src": "/videos/usda-microwave.mp4",
+      "page": "https://commons.wikimedia.org/wiki/File:(ASL)_Microwaving_Convenience_Foods_USDA.webm",
+      "credit": "USDA Food Safety and Inspection Service, 2011",
+      "licence": "Public domain (US government work)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/75/%28ASL%29_Microwaving_Convenience_Foods_USDA.webm",
+      "model": "iris.5.gaze",
+      "job": "slrtx_9c5c2ac866c949b5abc328605f5caaef",
+      "confidence": 0.6228869511631077,
+      "translatedAt": "2026-12-31T11:08:03.215Z",
+      "segments": [
+        {
+          "id": "seg_610a99579b5149c49787bdbfbef8031a",
+          "start": 5.511,
+          "end": 6.534,
+          "text": "Are you ready to eat?"
+        },
+        {
+          "id": "seg_936f85c6a19945f5971ca80e8ff64bf6",
+          "start": 7.095,
+          "end": 12.078,
+          "text": "Did you realize that we rely heavily on microwaves in the 20th century?"
+        },
+        {
+          "id": "seg_6ee431b092e74189a7a3d5379016a6ce",
+          "start": 12.639,
+          "end": 19.47,
+          "text": "Over 90 percent of the homes here in America always make sure food is cooked safely before eating, right?"
+        },
+        {
+          "id": "seg_a7ffef4f7e33459b90377fee09dec24e",
+          "start": 29.601,
+          "end": 32.208,
+          "text": "Most of what we microwave is frozen fast food."
+        },
+        {
+          "id": "seg_01633d3bd7f14f0aa986c31d764f2ba0",
+          "start": 32.373,
+          "end": 38.808,
+          "text": "A few years ago, salmonella bacteria was found in frozen foods, and many people got sick."
+        },
+        {
+          "id": "seg_892ebb06a0c84d3e8755d8a72f7e2b51",
+          "start": 39.897,
+          "end": 49.368,
+          "text": "Some people did not read the instructions, which said the food should not be microwaved."
+        },
+        {
+          "id": "seg_4b063a3763e541a2b46fade38ef7ec4a",
+          "start": 49.665,
+          "end": 52.8,
+          "text": "As a result, they were sick within a few hours after eating."
+        },
+        {
+          "id": "seg_76c27f523fd94ed28b01f477b805309a",
+          "start": 53.625,
+          "end": 74.811,
+          "text": "Foods have labels that say \"safe to cook in the microwave.\" That's fine, but how do you know that food is safe to cook in an oven, stove, grill, or other appliance?"
+        },
+        {
+          "id": "seg_fd3b877feb52416582b8efb3d29f769d",
+          "start": 75.273,
+          "end": 83.292,
+          "text": "As I explained at the end of my last video, simply read the food label and follow the instructions."
+        },
+        {
+          "id": "seg_7af1078ab22349a1b0afc7fdbd17f8f6",
+          "start": 83.853,
+          "end": 90.552,
+          "text": "If the food says to cook for between 3 and 5 minutes, that means some microwaves have a high wattage."
+        },
+        {
+          "id": "seg_7394beeb8ebf4a598fc44e509f6dd6de",
+          "start": 91.839,
+          "end": 97.746,
+          "text": "A high-wattage microwave will cook it in 3 minutes, and a low-wattage microwave will take 5 minutes."
+        },
+        {
+          "id": "seg_fb9c47928c7c452ca0c3af256ea5e28a",
+          "start": 98.175,
+          "end": 103.29,
+          "text": "If you don't know your microwave's wattage, watch the videocast."
+        },
+        {
+          "id": "seg_34805b43a31b4c078ac228f417c4b1d5",
+          "start": 106.26,
+          "end": 109.263,
+          "text": "It's best to follow the shorter cooking time."
+        },
+        {
+          "id": "seg_97b2af5677a04b78a958134ab9d546a0",
+          "start": 109.56,
+          "end": 113.883,
+          "text": "If it's not yet safe, you can increase the cooking time."
+        },
+        {
+          "id": "seg_f330ac02542b4df3bc925bb7a5d553f6",
+          "start": 114.312,
+          "end": 119.427,
+          "text": "But if you cook it too long, you can ruin the food."
+        },
+        {
+          "id": "seg_9e81f953d4e54bf0a43710bc9dd730ee",
+          "start": 120.648,
+          "end": 128.667,
+          "text": "Microwaves can cook food unevenly, leaving cold spots where dangerous bacteria can still survive."
+        },
+        {
+          "id": "seg_291457628f31492a9af6a0c55d012410",
+          "start": 135.927,
+          "end": 138.534,
+          "text": "Meat typically reaches a safe internal temperature of 145 degrees Fahrenheit."
+        },
+        {
+          "id": "seg_56314e31efd945f4827a247b92611279",
+          "start": 138.699,
+          "end": 141.834,
+          "text": "If the food is less than 145 degrees Fahrenheit, it cannot be cooked safely."
+        },
+        {
+          "id": "seg_56f1d79a6cfb4cad80934ec0be7e204f",
+          "start": 154.209,
+          "end": 176.946,
+          "text": "If you think your food is done heating, use a food thermometer to test the temperature. Also, follow the recommended temperatures, and then you can eat and enjoy your food. To reduce your risk of food poisoning, visit www.foodsafety.gov."
+        }
+      ],
+      "captions": true,
+      "seconds": 180,
+      "sound": false
+    },
+    {
+      "id": "cdc-children-questions",
+      "title": "Children's questions about COVID-19 (2020)",
+      "src": "/videos/cdc-children-questions.mp4",
+      "page": "https://commons.wikimedia.org/wiki/File:ASL_Video_Series-_Answers_to_Questions_from_Children_about_COVID-19.webm",
+      "credit": "Centers for Disease Control and Prevention, 2020",
+      "licence": "Public domain (US government work)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/ASL_Video_Series-_Answers_to_Questions_from_Children_about_COVID-19.webm",
+      "captions": false,
+      "seconds": 244,
+      "sound": false,
+      "model": "iris.5.gaze",
+      "job": "slrtx_48dc94de985d453698f63a17a6de074b",
+      "confidence": 0.6685281084322767,
+      "translatedAt": "2026-12-31T21:49:54.769Z",
+      "segments": [
+        {
+          "id": "seg_681c945fff9144c68c3ea8e3a7d5cfdb",
+          "start": 1.353,
+          "end": 4.092,
+          "text": "How do you answer children's curious questions about COVID-19?"
+        },
+        {
+          "id": "seg_a823be7462b44f94bb437cc436944287",
+          "start": 15.774,
+          "end": 22.077,
+          "text": "What are the most frequent questions children ask about COVID-19?"
+        },
+        {
+          "id": "seg_96f8672a6c304c7f9af1d07f438973d4",
+          "start": 22.506,
+          "end": 24.453,
+          "text": "What is COVID-19?"
+        },
+        {
+          "id": "seg_137f2d85a7de47128485463fc4af77c1",
+          "start": 26.631,
+          "end": 47.718,
+          "text": "COVID-19, or coronavirus disease 2019, is a new illness that doctors and scientists are still studying."
+        },
+        {
+          "id": "seg_8b6681b0c7f74fc1ab4aad140c8d271b",
+          "start": 48.18,
+          "end": 52.371,
+          "text": "Many people have gotten sick."
+        },
+        {
+          "id": "seg_dcc4cc9bedf148b39540b247ddf7ef8b",
+          "start": 53.856,
+          "end": 65.571,
+          "text": "Scientists and doctors think most people will be okay, but some kids and some adults can get very sick."
+        },
+        {
+          "id": "seg_fac6c64ae829485baba84adb2f636290",
+          "start": 66.264,
+          "end": 73.359,
+          "text": "Doctors, health experts, and researchers are working hard to help people recover."
+        },
+        {
+          "id": "seg_53b6eb53dfaa47afbbab26502da71b79",
+          "start": 75.9,
+          "end": 98.307,
+          "text": "If a child asks about COVID-19, describe the symptoms, such as coughing, sneezing, shortness of breath, a sore throat, or a runny or stuffy nose."
+        },
+        {
+          "id": "seg_b26ddb034e1347ed9e82fb5f87698d61",
+          "start": 101.409,
+          "end": 114.048,
+          "text": "Avoid touching your face, especially your eyes, nose, and mouth, to prevent the spread of germs."
+        },
+        {
+          "id": "seg_a68b82f5af51455dbc7a9daf592abadc",
+          "start": 115.698,
+          "end": 120.417,
+          "text": "Wash your hands with soap and water for at least 20 seconds."
+        },
+        {
+          "id": "seg_40ee0d46039f4934b39d0a0558cbb19d",
+          "start": 120.978,
+          "end": 134.673,
+          "text": "If soap and water are not available, use a hand sanitizer that contains at least 60 percent alcohol."
+        },
+        {
+          "id": "seg_e3438ea87a084e58837fb79d1bd8079f",
+          "start": 136.323,
+          "end": 140.382,
+          "text": "Wash your hands with soap and water for at least 20 seconds."
+        },
+        {
+          "id": "seg_59fa3fb3ff334e77906baeac308ad061",
+          "start": 141.306,
+          "end": 142.857,
+          "text": "How long should you wash your hands?"
+        },
+        {
+          "id": "seg_dcc0e090af984b7e953f6156544d021c",
+          "start": 145.134,
+          "end": 156.585,
+          "text": "Sing \"Happy Birthday to You\" twice as a timer."
+        },
+        {
+          "id": "seg_35b492aa7fe1435ba220c1daf7fbddd7",
+          "start": 159.258,
+          "end": 167.937,
+          "text": "Clean everything, such as desks, doorknobs, and light switches at home."
+        },
+        {
+          "id": "seg_6b1788b5b54a4f0c92b59f850df7d4c2",
+          "start": 168.762,
+          "end": 179.157,
+          "text": "If you don't want to get sick, you don't want to get others' germs on you."
+        },
+        {
+          "id": "seg_3cf1aaec76854f4da33cdb35c00a362a",
+          "start": 183.084,
+          "end": 199.815,
+          "text": "People with COVID-19 can have symptoms similar to the flu, such as fever and cough."
+        },
+        {
+          "id": "seg_8b67b3787bfe490fb3c1d206714984f0",
+          "start": 202.653,
+          "end": 204.6,
+          "text": "It's not the same as breathing."
+        },
+        {
+          "id": "seg_33d9a0db365e40db93f1319c62b498ee",
+          "start": 207.273,
+          "end": 222.552,
+          "text": "If you are sick, it does not necessarily mean that you have COVID-19."
+        },
+        {
+          "id": "seg_f9cc8a7aa5e8420a8d112c98bc6575ed",
+          "start": 222.981,
+          "end": 224.532,
+          "text": "You may have allergies or other germs, so you do not necessarily have COVID-19."
+        },
+        {
+          "id": "seg_198ecd583d76458eb6f8e56f7f92bf98",
+          "start": 227.073,
+          "end": 240.174,
+          "text": "You can go to CDC.gov/covid19 or go to coronavirus.gov."
+        }
+      ]
+    },
+    {
+      "id": "cdc-school-out",
+      "title": "Keeping children healthy (2020)",
+      "src": "/videos/cdc-school-out.mp4",
+      "page": "https://commons.wikimedia.org/wiki/File:ASL_Video_Series-_Tips_to_Keep_Children_Healthy_While_School_is_Out.webm",
+      "credit": "Centers for Disease Control and Prevention, 2020",
+      "licence": "Public domain (US government work)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/46/ASL_Video_Series-_Tips_to_Keep_Children_Healthy_While_School_is_Out.webm",
+      "captions": false,
+      "seconds": 264,
+      "sound": false,
+      "model": "iris.5.gaze",
+      "job": "slrtx_2ffe95e39cf4474c8e1161e679be2850",
+      "confidence": 0.7678765827491513,
+      "translatedAt": "2026-12-31T21:51:17.006Z",
+      "segments": [
+        {
+          "id": "seg_5ec1870d956743eea14b1581654b930b",
+          "start": 1.32,
+          "end": 2.871,
+          "text": "School is closed."
+        },
+        {
+          "id": "seg_b1754c81fdd345e5bee3b4e961ff44f4",
+          "start": 3.168,
+          "end": 5.379,
+          "text": "Here are tips for keeping children healthy."
+        },
+        {
+          "id": "seg_eafc7004ac914a60b4016efdb8224846",
+          "start": 13.893,
+          "end": 35.112,
+          "text": "Current studies show that children have a similar risk of getting infected with COVID-19 as adults, but some children are at higher risk of becoming seriously ill."
+        },
+        {
+          "id": "seg_de9c548a38724fc78f603b707aa7c10f",
+          "start": 36.3,
+          "end": 51.843,
+          "text": "Most children who are infected with COVID-19 have only mild symptoms, such as a low-grade fever and a cough."
+        },
+        {
+          "id": "seg_e5c1fd664fe64041ab5763a8090f626b",
+          "start": 52.833,
+          "end": 57.156,
+          "text": "Occasionally, they may also have vomiting or diarrhea."
+        },
+        {
+          "id": "seg_54973894a5a847b9b723588d282b5078",
+          "start": 58.476,
+          "end": 70.323,
+          "text": "Some children are at higher risk than others, such as those with certain medical conditions or other health care needs."
+        },
+        {
+          "id": "seg_024a6366a6d7417484783c5e5832cec5",
+          "start": 78.573,
+          "end": 103.092,
+          "text": "While we are still studying, we know that children can still spread the virus, and that other risk factors, such as age or underlying medical conditions, can increase a child's risk of getting COVID-19."
+        },
+        {
+          "id": "seg_99e19260034f42599c373c6fa2fc6861",
+          "start": 103.917,
+          "end": 107.844,
+          "text": "COVID-19 prevention: Healthy practices."
+        },
+        {
+          "id": "seg_961aecdf74ac4e268e59e597af0ff0e0",
+          "start": 108.009,
+          "end": 125.268,
+          "text": "Wash your hands regularly with soap and water or an alcohol-based hand sanitizer."
+        },
+        {
+          "id": "seg_d70ee08d3b2b46578439c5983d90ccf7",
+          "start": 126.72,
+          "end": 131.175,
+          "text": "Other people cough or sneeze near you."
+        },
+        {
+          "id": "seg_305094ad566143238acb06a824d694de",
+          "start": 132.264,
+          "end": 147.411,
+          "text": "Every day, wipe down surfaces such as tables, desks, counters, and chairs with disinfectant wipes or a disinfectant spray."
+        },
+        {
+          "id": "seg_d37f90b61e8c45c29c59097354975598",
+          "start": 147.807,
+          "end": 158.598,
+          "text": "Turn on the lights, turn on the TV, turn on the VCR, clean the desk, clean the bathroom, etc."
+        },
+        {
+          "id": "seg_7d836532601c4fc0bab9f6a88a30991b",
+          "start": 159.819,
+          "end": 166.914,
+          "text": "Use laundry detergent to wash toys."
+        },
+        {
+          "id": "seg_4de04043fe2b4873bff504bc1079794b",
+          "start": 167.211,
+          "end": 172.986,
+          "text": "Read the instructions from the toy manufacturer."
+        },
+        {
+          "id": "seg_2a7c088c94a84fb79c857a6ecced6e6b",
+          "start": 174.669,
+          "end": 182.424,
+          "text": "Use warm, soapy water and dry thoroughly before using."
+        },
+        {
+          "id": "seg_0e28af2aeb5747e9b3503d50574c093a",
+          "start": 184.041,
+          "end": 187.968,
+          "text": "Stay at least 6 feet away from others."
+        },
+        {
+          "id": "seg_39c6cca377c24909954cd77d6f2d4820",
+          "start": 188.529,
+          "end": 188.628,
+          "text": "Why?"
+        },
+        {
+          "id": "seg_6a51f9b43e0d4bd8b98511681653ec35",
+          "start": 189.189,
+          "end": 191.136,
+          "text": "To reduce the spread of COVID-19."
+        },
+        {
+          "id": "seg_45ee729143764be7bb393b27e5bf83d2",
+          "start": 194.271,
+          "end": 199.914,
+          "text": "When schools are closed, it is important for children to stay home as much as possible."
+        },
+        {
+          "id": "seg_f8cbc33a51a74ac38e87a4de0b9ce266",
+          "start": 200.079,
+          "end": 213.906,
+          "text": "If children do go outside to play, it is important that they stay at least 6 feet away from other people outside their household."
+        },
+        {
+          "id": "seg_f48c062de2b44f0bb3acd9bef482a4f5",
+          "start": 215.094,
+          "end": 221.661,
+          "text": "How to stay away from others to help encourage more social distancing."
+        },
+        {
+          "id": "seg_b0d55c41aca0478d8e9837f4bc49913d",
+          "start": 227.205,
+          "end": 228.36,
+          "text": "You can also call them."
+        },
+        {
+          "id": "seg_3a8f555c498e4ebda82bd3bdf6b4dde3",
+          "start": 228.525,
+          "end": 232.848,
+          "text": "Remember, it is important to keep children away from each other."
+        },
+        {
+          "id": "seg_ea9d4a83f23d4cfd990796e0baf0e87e",
+          "start": 237.039,
+          "end": 249.447,
+          "text": "For more information, go to cdc.gov/coronavirus."
+        },
+        {
+          "id": "seg_6e1ac969e3384d648bc7bb5535209054",
+          "start": 249.975,
+          "end": 253.836,
+          "text": "For more information, you can go to www.usa.gov."
+        },
+        {
+          "id": "seg_8e81f218d5f1498a95992566c2429d1e",
+          "start": 254.892,
+          "end": 259.743,
+          "text": "How can we work together to prevent the spread of COVID-19?"
+        }
+      ]
+    },
+    {
+      "id": "cdc-stress",
+      "title": "Managing stress and anxiety (2020)",
+      "src": "/videos/cdc-stress.mp4",
+      "page": "https://commons.wikimedia.org/wiki/File:ASL_Video_Series-_Managing_Stress_and_Anxiety.webm",
+      "credit": "Centers for Disease Control and Prevention, 2020",
+      "licence": "Public domain (US government work)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/ASL_Video_Series-_Managing_Stress_and_Anxiety.webm",
+      "captions": false,
+      "seconds": 203,
+      "sound": false,
+      "model": "iris.5.gaze",
+      "job": "slrtx_8bd55d05ecc3433ab7b9c4daf6b283e6",
+      "confidence": 0.7296899556415652,
+      "translatedAt": "2026-12-31T21:52:26.649Z",
+      "segments": [
+        {
+          "id": "seg_85a6018e458d44018667f4d538fe949d",
+          "start": 0.561,
+          "end": 3.432,
+          "text": "How do you manage stress?"
+        },
+        {
+          "id": "seg_941d5798667b47339dfdbc452d6d8e8b",
+          "start": 11.979,
+          "end": 16.566,
+          "text": "COVID-19 is a very serious situation."
+        },
+        {
+          "id": "seg_4e58a449688d4afea472c77d52d3f782",
+          "start": 17.655,
+          "end": 19.338,
+          "text": "How can we respond to the stress?"
+        },
+        {
+          "id": "seg_110db0ecf7d44764b32ec3d5d5d7214e",
+          "start": 21.384,
+          "end": 32.967,
+          "text": "At this time, adults and children may feel anxious, angry, sad, or overwhelmed."
+        },
+        {
+          "id": "seg_eac3c7c2620641ec937d16ce89ccd498",
+          "start": 35.376,
+          "end": 41.943,
+          "text": "How can you reduce stress for yourself and the people you care about?"
+        },
+        {
+          "id": "seg_68d3c31564514d3a957ff377ce36da3a",
+          "start": 43.758,
+          "end": 58.377,
+          "text": "Common signs of stress include changes in sleep patterns, changes in eating habits, difficulty concentrating, and worsening of physical health problems."
+        },
+        {
+          "id": "seg_37f4bdecd48e4d67bcb8a6525c5c648d",
+          "start": 63.657,
+          "end": 72.336,
+          "text": "It can also lead to using more tobacco, cigarettes, and other drugs."
+        },
+        {
+          "id": "seg_75be0655c3be456d9a58bb201d3774f1",
+          "start": 72.897,
+          "end": 78.936,
+          "text": "Taking a break from the news, including social media, can help you feel less overwhelmed."
+        },
+        {
+          "id": "seg_b8c9e8e2d73f42c2a8b48ba9c53fc05a",
+          "start": 81.576,
+          "end": 87.483,
+          "text": "Take care of your body by breathing deeply and exercising."
+        },
+        {
+          "id": "seg_63bac04324464baaaef2023c20a9f1a7",
+          "start": 89.331,
+          "end": 95.634,
+          "text": "Take care of yourself by exercising regularly and eating a healthy diet."
+        },
+        {
+          "id": "seg_732e5cd0a95e477894f3f642d5ad0e4d",
+          "start": 99.297,
+          "end": 102.96,
+          "text": "Get enough sleep each night, at least 7-9 hours."
+        },
+        {
+          "id": "seg_c8e55e8e3c1b4b1ebc43ecf8a5ae7ff4",
+          "start": 103.389,
+          "end": 108.768,
+          "text": "Avoid alcohol and drugs."
+        },
+        {
+          "id": "seg_500018e7164b4b44b43225dd3023808c",
+          "start": 112.695,
+          "end": 118.734,
+          "text": "Also, you can take time to relax and do activities and hobbies that you enjoy."
+        },
+        {
+          "id": "seg_b9ef9182c77741a78b19cfe39939250f",
+          "start": 124.509,
+          "end": 132.66,
+          "text": "You can also reach out to others by phone, text, or email to share your concerns and feelings with people you trust."
+        },
+        {
+          "id": "seg_8c5855d8109d4be5a7b9ca765eabd172",
+          "start": 138.039,
+          "end": 147.378,
+          "text": "If you know someone who has a mental health condition, it is important to continue their medication and to be aware of any new symptoms."
+        },
+        {
+          "id": "seg_a89e16bd1019446fa6b4d7a4298dd1a4",
+          "start": 150.546,
+          "end": 153.549,
+          "text": "If your symptoms get worse, contact your doctor or therapist."
+        },
+        {
+          "id": "seg_5e1f1a39d808428e8863f8fbab0d3d2b",
+          "start": 154.506,
+          "end": 165.165,
+          "text": "If you have any concerns, or if stress has been disrupting your daily routine for several days, reach out for help."
+        },
+        {
+          "id": "seg_c9daf03fddbf4f87b363195d1eb337eb",
+          "start": 167.376,
+          "end": 176.979,
+          "text": "If you or someone you know is feeling overwhelmed with feelings of sadness, depression, or anxiety, please call 1-800-273-TALK (8255)."
+        },
+        {
+          "id": "seg_c5e6152e898e4842982a74ee978c063d",
+          "start": 179.586,
+          "end": 196.878,
+          "text": "You can call 985-5990 or text 667-4646 for support. For more information, visit www.cdc.gov/coronavirus."
+        }
+      ]
+    },
+    {
+      "id": "cdc-handwashing",
+      "title": "Washing your hands (2020)",
+      "src": "/videos/cdc-handwashing.mp4",
+      "page": "https://commons.wikimedia.org/wiki/File:ASL_Video_Series-_What_You_Need_to_Know_About_Handwashing.webm",
+      "credit": "Centers for Disease Control and Prevention, 2020",
+      "licence": "Public domain (US government work)",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/47/ASL_Video_Series-_What_You_Need_to_Know_About_Handwashing.webm",
+      "captions": false,
+      "seconds": 139,
+      "sound": false,
+      "model": "iris.5.gaze",
+      "job": "slrtx_0f9771a77925423f8f56af34903ddd44",
+      "confidence": 0.6128375382174924,
+      "translatedAt": "2026-12-31T21:53:25.827Z",
+      "segments": [
+        {
+          "id": "seg_e58344a44d6241b4a0d7274168837594",
+          "start": 0.495,
+          "end": 2.97,
+          "text": "What do you need to know?"
+        },
+        {
+          "id": "seg_74a0d94c5aac42a48d29d8b27f69c0e9",
+          "start": 9.504,
+          "end": 22.143,
+          "text": "To remove dirt and germs, wash your hands with soap and water."
+        },
+        {
+          "id": "seg_4c55ee1a5e6f47338887e42e21282afe",
+          "start": 24.981,
+          "end": 33.924,
+          "text": "If soap and water aren't available, use an alcohol-based hand sanitizer and rub your hands together for at least 20 seconds."
+        },
+        {
+          "id": "seg_0c1444584aba4affb0470f1ce5cc4692",
+          "start": 37.257,
+          "end": 38.544,
+          "text": "I'm going to open the door."
+        },
+        {
+          "id": "seg_4739a46378354e9c88a024fb33c80228",
+          "start": 40.854,
+          "end": 52.041,
+          "text": "Use paper towels or clean cloth towels that are dry and lint-free."
+        },
+        {
+          "id": "seg_a6ae5bf8be574c23b7c5ba20e7765519",
+          "start": 56.166,
+          "end": 64.581,
+          "text": "When you're done, you'll need to control the paper, then place it on the other side."
+        },
+        {
+          "id": "seg_618b2efb1488444086bbb19cc5ad97ce",
+          "start": 65.736,
+          "end": 73.755,
+          "text": "Use soap and water, either warm or cold."
+        },
+        {
+          "id": "seg_0dd053042ef249edbf496ebdf4a7a318",
+          "start": 74.052,
+          "end": 82.599,
+          "text": "The soap must be antibacterial, not regular soap."
+        },
+        {
+          "id": "seg_2e9dc77e07f84955becb107ef7c30788",
+          "start": 84.513,
+          "end": 91.08,
+          "text": "Soap and water are the best way to wash your hands."
+        },
+        {
+          "id": "seg_bdad88b393004f8dbd6156494fd853b3",
+          "start": 92.037,
+          "end": 95.964,
+          "text": "If soap and water are not available, use an alcohol-based hand sanitizer."
+        },
+        {
+          "id": "seg_1fd6ed55d391472b82a19939e830bc70",
+          "start": 97.02,
+          "end": 106.491,
+          "text": "Wash your hands with soap and water for at least 20 seconds, especially after using the bathroom, before eating, and after blowing your nose, coughing, or sneezing."
+        },
+        {
+          "id": "seg_1e6a109633864aff882d2aff87b3c84a",
+          "start": 107.778,
+          "end": 124.575,
+          "text": "If soap and water are not available, use a hand sanitizer that contains at least 60% alcohol."
+        },
+        {
+          "id": "seg_77f1164566eb4eb99ce16d328758b668",
+          "start": 127.149,
+          "end": 136.059,
+          "text": "For more information, go to CDC.gov/handwashing."
+        }
+      ]
+    }
+  ]
+}

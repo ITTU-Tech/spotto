@@ -1,0 +1,29 @@
+{
+  "note": "USDA lines were checked against the captions in the videos on 31 Dec 2026. The CDC videos have no captions: on 1 Jan 2027 their lines were read for sense and against text shown in the picture. library.json keeps what IRIS 5 wrote.",
+  "hide": {
+    "seg_291457628f31492a9af6a0c55d012410": "Says 145°F; the captions say to turn the dish halfway.",
+    "seg_56314e31efd945f4827a247b92611279": "Says 145°F; the captions never mention it.",
+    "seg_6ee431b092e74189a7a3d5379016a6ce": "Says 90% of homes check their food; the captions say 90% own a microwave.",
+    "seg_76c27f523fd94ed28b01f477b805309a": "Asks about ovens and grills; the captions ask about microwaved food.",
+    "seg_a7ffef4f7e33459b90377fee09dec24e": "Does not match the captions.",
+    "seg_610a99579b5149c49787bdbfbef8031a": "Does not match the captions.",
+    "seg_0dd053042ef249edbf496ebdf4a7a318": "Says the soap must be antibacterial. CDC says plain soap works.",
+    "seg_a6ae5bf8be574c23b7c5ba20e7765519": "Makes no sense as English.",
+    "seg_0c1444584aba4affb0470f1ce5cc4692": "Makes no sense as English.",
+    "seg_8b67b3787bfe490fb3c1d206714984f0": "Makes no sense as English.",
+    "seg_6b1788b5b54a4f0c92b59f850df7d4c2": "Garbled: about not sharing germs.",
+    "seg_d70ee08d3b2b46578439c5983d90ccf7": "Half a sentence.",
+    "seg_d37f90b61e8c45c29c59097354975598": "Garbled: a list of things to clean, read as things to switch on.",
+    "seg_3a8f555c498e4ebda82bd3bdf6b4dde3": "Garbled and misleading without the 2020 context.",
+    "seg_b0d55c41aca0478d8e9837f4bc49913d": "Half a sentence."
+  },
+  "text": {
+    "seg_7e8a5e3094884b9fa853fce7f1134e5e": "Cooking: Keep in mind that any ground beef must be cooked to an internal temperature of 160°F (71°C) for it to be safe to eat. Use a food thermometer to know it is fully cooked, because color is not a reliable sign that food is done.",
+    "seg_3d7449b0ffd24c35843592903fe02a17": "Pregnant women, children, babies, older adults, people with HIV, and people undergoing chemotherapy have weakened immune systems and can easily be affected by E. coli O157:H7.",
+    "seg_56f1d79a6cfb4cad80934ec0be7e204f": "If you think your food is done heating, use a food thermometer to test the temperature in the center and in several other places. Also, follow the recommended temperatures, and then you can eat and enjoy your food. To reduce your risk of food poisoning, visit www.foodsafety.gov.",
+    "seg_3a661cb9081d4eeeb99bc4fc45d2a3b2": "If you have any questions, please call us at 1-888-674-6854. Thank you for your interest. If you have any comments, please send an email to signfsis@fsis.usda.gov.",
+    "seg_925a19f31dd34e12a1a61b6dac0dff98": "Chill: Follow the \"2 Hour Rule.\" Refrigerate or freeze food within 2 hours. In hot weather above 90°F (32°C), refrigerate or freeze it within 1 hour. Don't leave meat, fish, poultry or cooked food sitting out.",
+    "seg_c5e6152e898e4842982a74ee978c063d": "You can call 1-800-985-5990 or text TalkWithUs to 66746 for support. For more information, visit www.cdc.gov/coronavirus.",
+    "seg_c9daf03fddbf4f87b363195d1eb337eb": "If you or someone you know is feeling overwhelmed with feelings of sadness, depression, or anxiety, please call 1-800-985-5990."
+  }
+}

@@ -1,0 +1,17 @@
+.env
+.env.*
+.git
+.gitignore
+node_modules/
+test/
+ingest.mjs
+*.part
+code.txt
+deploy.sh
+stills.py
+
+skeleton.py
+clean.py
+docs/
+.github/
+*.md

@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.part
+*.log
+__pycache__/

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spotto: find the moment it was signed</title>
+<meta name="description" content="For Deaf parents. Sign or type a question about your child, and see the moment it was answered in American Sign Language.">
+<meta name="theme-color" content="#00545f">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="font/nunito-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-view="library">
+<a class="skip" href="#main">Skip to the videos</a>
+<p id="urgent" role="alert" hidden><strong>Is this an emergency?</strong> Call 911 now, or text 911 where your area supports it. For a swallowed poison or medicine, you can also use <a href="https://www.poison.org" target="_blank" rel="noopener">poison.org</a> without a phone call.</p>
+<header>
+  <div id="wall" aria-hidden="true">
+    <div class="panel"><video src="loops/cdc-parents.mp4" poster="loops/cdc-parents.webp" muted playsinline preload="auto" tabindex="-1"></video></div>
+    <div class="panel"><video src="loops/usda-ecoli.mp4" poster="loops/usda-ecoli.webp" muted playsinline preload="auto" tabindex="-1"></video></div>
+    <div class="panel"><video src="loops/usda-campylobacter.mp4" poster="loops/usda-campylobacter.webp" muted playsinline preload="auto" tabindex="-1"></video></div>
+    <div class="panel"><video src="loops/usda-microwave.mp4" poster="loops/usda-microwave.webp" muted playsinline preload="auto" tabindex="-1"></video></div>
+  </div>
+  <div class="wrap">
+    <a class="name" href="./">Spotto</a>
+    <h1>Find the moment it was signed</h1>
+    <div class="status">
+      <button type="button" id="back" class="second">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+        All videos
+      </button>
+      <p id="summary" role="status">Loading the videos</p>
+    </div>
+    <form id="search" role="search">
+      <label for="q">For Deaf parents: sign or type what's on your mind, and see the answer in ASL.</label>
+      <div class="field">
+        <div id="mascot" data-pose="idle" aria-hidden="true">
+          <i id="turn"></i>
+          <img data-for="idle" src="mascot/idle.webp" alt="" width="400" height="400">
+          <img data-for="look" src="mascot/look.webp" alt="" width="400" height="400">
+          <img data-for="found" src="mascot/found.webp" alt="" width="400" height="400">
+          <img data-for="none" src="mascot/none.webp" alt="" width="400" height="400">
+        </div>
+        <input id="q" name="q" type="search" autocomplete="off" maxlength="200" enterkeyhint="search" placeholder="Is raw milk safe?">
+        <button type="button" id="sign" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h9.5a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2ZM15.5 10.8l5-2.8a1 1 0 0 1 1.5.9v6.2a1 1 0 0 1-1.5.9l-5-2.8"/></svg>
+          <span>Sign it</span>
+        </button>
+        <button type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 17.5a7 7 0 1 0 0-14 7 7 0 0 0 0 14ZM15.6 15.6 21 21"/></svg>
+          <span>Search</span>
+        </button>
+      </div>
+    </form>
+    <div id="examples" role="group" aria-label="Example questions">
+      <button type="button">My child is upset</button>
+      <button type="button">Is a pink burger safe to eat?</button>
+      <button type="button">How do I wash my hands?</button>
+    </div>
+    <section id="camera" hidden aria-label="Sign your question">
+      <video id="preview" muted playsinline></video>
+      <div>
+        <p id="cameraStatus" role="status"></p>
+        <div class="row">
+          <button type="button" id="record">Start recording</button>
+          <button type="button" id="closeCamera" class="second">Close camera</button>
+        </div>
+        <p class="note">Your recording goes to Sign-Speak to be translated. Spotto does not keep it.</p>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main id="main" class="wrap" tabindex="-1">
+  <div id="shelf">
+    <h2>Health advice for families, in ASL</h2>
+    <button type="button" id="addOpen" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      Add your video
+    </button>
+  </div>
+  <ul id="library" aria-label="Videos"></ul>
+
+  <div id="watch">
+    <section id="player" aria-label="Video">
+      <div id="screen">
+        <video id="video" playsinline preload="metadata"></video>
+        <div id="depth" hidden>
+          <canvas id="skeleton" tabindex="0" role="img" aria-label="A 3D figure that copies the signer's arms and hands. Left and right arrow keys turn it."></canvas>
+          <p id="depthNote">Drag to turn. It can miss a finger. For the face, watch the signer.</p>
+        </div>
+      </div>
+      <div id="controls">
+        <button type="button" id="play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="when-paused" d="M8 5.500v13l10.500-6.500Z"/><path class="when-playing" d="M8.500 5.500v13M15.500 5.500v13"/></svg>
+          <span>Play</span>
+        </button>
+        <button type="button" id="open3d" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.400v9.200l-8 4.600-8-4.600V7.400ZM4 7.400l8 4.600 8-4.600M12 12v9.200"/></svg>
+          <span>3D view</span>
+        </button>
+        <div id="marks" role="slider" tabindex="0" aria-label="Place in the video" aria-valuemin="0"><b></b></div>
+        <span id="clock"></span>
+        <button type="button" id="sound" class="round" aria-pressed="true" aria-label="Sound" title="Sound">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500Z"/><path class="on" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/><path class="off" d="m16 9.500 5 5m0-5-5 5"/></svg>
+        </button>
+        <button type="button" id="full" class="round" aria-label="Full screen" title="Full screen">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+        </button>
+      </div>
+      <p id="line" aria-live="polite"></p>
+      <div class="under">
+        <p id="about"></p>
+        <button type="button" id="copy" title="Copy a link to this moment">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3A4.5 4.5 0 0 0 13 4.600l-1 1M14 10a4.500 4.500 0 0 0-6.400 0l-3 3A4.500 4.500 0 0 0 11 19.400l1-1"/></svg>
+          <span id="copyText" role="status">Copy link</span>
+        </button>
+        <fieldset id="speed">
+          <legend>Speed</legend>
+          <label><input type="radio" name="speed" value="0.5"><span>Half</span></label>
+          <label><input type="radio" name="speed" value="0.75"><span>Slower</span></label>
+          <label><input type="radio" name="speed" value="1" checked><span>Normal</span></label>
+        </fieldset>
+      </div>
+    </section>
+    <section id="results" aria-label="Moments">
+      <div id="tabs" role="group" aria-label="What to show">
+        <button type="button" id="showMatches" aria-pressed="true">Matches</button>
+        <button type="button" id="showAll" aria-pressed="false">Full text</button>
+      </div>
+      <p id="near" hidden>No line answers this directly. These only share some of your words.</p>
+      <ol id="list"></ol>
+      <p class="note">The English is automatic and can be wrong. Check the signing, above all for numbers and safety advice.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>How far you can trust the English</h2>
+    <p>IRIS 5 by Sign-Speak turns the signing into English. We compared 59 lines with the captions in the USDA videos: 30 were right, 22 were partly right and 7 were wrong. Of the 7 wrong lines, 6 are left out and 1 is corrected from the captions. We also corrected 4 others. The 5 CDC videos have no captions to compare with. In the 4 newest, we left out 9 lines that made no sense or looked wrong, and corrected 2 phone numbers from the text in the video.</p>
+    <p>No Deaf signer has tested Spotto yet. If a line is wrong, you can correct it, and the correction goes to Sign-Speak.</p>
+  </div>
+</footer>
+
+<dialog id="add" aria-labelledby="addTitle">
+  <h2 id="addTitle">Add your video</h2>
+  <label for="addFile">Choose a video from this device</label>
+  <input type="file" id="addFile" accept="video/*">
+  <div id="addMark" hidden>
+    <p>Where is the signer? Drag a box around them, with both hands inside.</p>
+    <div id="stage" tabindex="0" role="group" aria-label="Marked part. Arrow keys move the box, Shift and arrow keys change its size.">
+      <video id="addVideo" muted playsinline preload="auto"></video>
+      <i id="mark"></i>
+    </div>
+    <div id="places" role="group" aria-label="Where the signer is">
+      <button type="button" data-place="whole">Whole picture</button>
+      <button type="button" data-place="bottom right">Bottom right</button>
+      <button type="button" data-place="bottom left">Bottom left</button>
+      <button type="button" data-place="top right">Top right</button>
+      <button type="button" data-place="top left">Top left</button>
+    </div>
+    <div id="startRow">
+      <label for="addStart">Start at</label>
+      <input type="range" id="addStart" min="0" step="1" value="0">
+    </div>
+    <p id="addRange"></p>
+  </div>
+  <p id="addStatus" role="status"></p>
+  <div class="row">
+    <button type="button" id="addRead" hidden>Read the signing</button>
+    <button type="button" id="addCancel" class="second">Cancel</button>
+  </div>
+  <p class="note">Only the marked part, without sound, goes to Sign-Speak, up to 60 seconds at a time. Your file stays in this browser and is gone when you close the page. Add only videos you are allowed to use. Is it your own YouTube video? Download it in YouTube Studio first, then choose the file here.</p>
+</dialog>
+
+<dialog id="fix" aria-labelledby="fixTitle">
+  <form method="dialog" id="fixForm">
+    <h2 id="fixTitle">Correct this line</h2>
+    <p id="fixOld"></p>
+    <label for="fixText">What was signed, in English</label>
+    <textarea id="fixText" rows="3" maxlength="500" required></textarea>
+    <p id="fixStatus" role="status"></p>
+    <div class="row">
+      <button type="submit">Send correction</button>
+      <button type="button" id="fixCancel" class="second">Cancel</button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>

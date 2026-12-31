@@ -1,0 +1,98 @@
+[
+  {
+    "id": "cdc-parents",
+    "title": "Parents supporting children",
+    "src": "/videos/cdc-parents.mp4",
+    "page": "https://commons.wikimedia.org/wiki/File:ASL_Video_Series-_Parents_Supporting_Children.webm",
+    "credit": "Centers for Disease Control and Prevention, 2020",
+    "licence": "Public domain (US government work)",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/13/ASL_Video_Series-_Parents_Supporting_Children.webm",
+    "captions": false,
+    "seconds": 263,
+    "sound": false
+  },
+  {
+    "id": "usda-ecoli",
+    "title": "What is E. coli?",
+    "src": "/videos/usda-ecoli.mp4",
+    "page": "https://commons.wikimedia.org/wiki/File:(ASL)_-_What_is_E._coli.webm",
+    "credit": "USDA Food Safety and Inspection Service, 2011",
+    "licence": "Public domain (US government work)",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/32/%28ASL%29_-_What_is_E._coli.webm",
+    "captions": true,
+    "seconds": 285,
+    "sound": true
+  },
+  {
+    "id": "usda-campylobacter",
+    "title": "Campylobacter",
+    "src": "/videos/usda-campylobacter.mp4",
+    "page": "https://commons.wikimedia.org/wiki/File:(ASL)_-_Campylobacter_2011.webm",
+    "credit": "USDA Food Safety and Inspection Service, 2011",
+    "licence": "Public domain (US government work)",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%28ASL%29_-_Campylobacter_2011.webm",
+    "captions": true,
+    "seconds": 217,
+    "sound": true
+  },
+  {
+    "id": "usda-microwave",
+    "title": "Microwaving convenience foods",
+    "src": "/videos/usda-microwave.mp4",
+    "page": "https://commons.wikimedia.org/wiki/File:(ASL)_Microwaving_Convenience_Foods_USDA.webm",
+    "credit": "USDA Food Safety and Inspection Service, 2011",
+    "licence": "Public domain (US government work)",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/75/%28ASL%29_Microwaving_Convenience_Foods_USDA.webm",
+    "captions": true,
+    "seconds": 180,
+    "sound": false
+  },
+  {
+    "id": "cdc-children-questions",
+    "title": "Children's questions about COVID-19 (2020)",
+    "src": "/videos/cdc-children-questions.mp4",
+    "page": "https://commons.wikimedia.org/wiki/File:ASL_Video_Series-_Answers_to_Questions_from_Children_about_COVID-19.webm",
+    "credit": "Centers for Disease Control and Prevention, 2020",
+    "licence": "Public domain (US government work)",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/ASL_Video_Series-_Answers_to_Questions_from_Children_about_COVID-19.webm",
+    "captions": false,
+    "seconds": 244,
+    "sound": false
+  },
+  {
+    "id": "cdc-school-out",
+    "title": "Keeping children healthy (2020)",
+    "src": "/videos/cdc-school-out.mp4",
+    "page": "https://commons.wikimedia.org/wiki/File:ASL_Video_Series-_Tips_to_Keep_Children_Healthy_While_School_is_Out.webm",
+    "credit": "Centers for Disease Control and Prevention, 2020",
+    "licence": "Public domain (US government work)",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/46/ASL_Video_Series-_Tips_to_Keep_Children_Healthy_While_School_is_Out.webm",
+    "captions": false,
+    "seconds": 264,
+    "sound": false
+  },
+  {
+    "id": "cdc-stress",
+    "title": "Managing stress and anxiety (2020)",
+    "src": "/videos/cdc-stress.mp4",
+    "page": "https://commons.wikimedia.org/wiki/File:ASL_Video_Series-_Managing_Stress_and_Anxiety.webm",
+    "credit": "Centers for Disease Control and Prevention, 2020",
+    "licence": "Public domain (US government work)",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/ASL_Video_Series-_Managing_Stress_and_Anxiety.webm",
+    "captions": false,
+    "seconds": 203,
+    "sound": false
+  },
+  {
+    "id": "cdc-handwashing",
+    "title": "Washing your hands (2020)",
+    "src": "/videos/cdc-handwashing.mp4",
+    "page": "https://commons.wikimedia.org/wiki/File:ASL_Video_Series-_What_You_Need_to_Know_About_Handwashing.webm",
+    "credit": "Centers for Disease Control and Prevention, 2020",
+    "licence": "Public domain (US government work)",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/47/ASL_Video_Series-_What_You_Need_to_Know_About_Handwashing.webm",
+    "captions": false,
+    "seconds": 139,
+    "sound": false
+  }
+]
