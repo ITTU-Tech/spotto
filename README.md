@@ -6,7 +6,7 @@
 
 **Try it now: [spotto-88575947316.us-east1.run.app](https://spotto-88575947316.us-east1.run.app)** (nothing to install, no account)
 
-[![Tests](https://github.com/Gary029/spotto/actions/workflows/tests.yml/badge.svg)](https://github.com/Gary029/spotto/actions/workflows/tests.yml)
+[![Tests](https://github.com/ITTU-Tech/spotto/actions/workflows/tests.yml/badge.svg)](https://github.com/ITTU-Tech/spotto/actions/workflows/tests.yml)
 
 Made for the IRIS 5 Hackathon by [Sign-Speak](https://www.sign-speak.com/hackathon), started 31 December 2026. IRIS 5 is Sign-Speak's AI that turns signing into English.
 
