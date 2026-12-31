@@ -43,7 +43,7 @@ header::before { content: ""; position: absolute; inset: 0; z-index: -1; backgro
 header.found { color: var(--ink); }
 header.found::before { clip-path: circle(150% at var(--eye-x, 75%) var(--eye-y, 50%)); }
 .name { color: inherit; text-decoration: none; font-size: 1.6rem; font-weight: 900; letter-spacing: -.02em; }
-h1 { font-size: clamp(2.3rem, 1.2rem + 4.2vw, 4.4rem); line-height: 1; font-weight: 950; font-stretch: 108%; letter-spacing: -.035em; max-width: 11ch; margin: 1.3rem 0 1rem; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 1.2rem + 4.2vw, 4.4rem); line-height: 1; font-weight: 950; font-stretch: 108%; letter-spacing: -.035em; max-width: 7.5ch; margin: 1.3rem 0 1rem; text-wrap: balance; }
 #search label { display: block; max-width: 25rem; margin-bottom: 1.1rem; font-size: 1.125rem; text-wrap: pretty; }
 .field { position: relative; display: flex; align-items: center; gap: .4rem; padding: .45rem; background: #fff; color: var(--ink); border-radius: 99rem; }
 .field:focus-within { outline: 3px solid var(--found); outline-offset: 3px; }
@@ -101,7 +101,7 @@ header .wrap { display: flex; flex-direction: column; align-items: stretch; }
 #summary { font-size: 1.25rem; font-weight: 800; letter-spacing: -.01em; margin-top: 1rem; text-wrap: balance; }
 #summary:empty { display: none; }
 [data-view="library"] :is(#back, #watch), [data-view="watch"] :is(#library, #shelf, #examples) { display: none; }
-[data-view="watch"] :is(h1, #search label) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0; }
+[data-view="watch"] :is(h1, #search label) { position: absolute; width: 1px; height: 1px; min-height: 0; overflow: hidden; clip-path: inset(50%); margin: 0; }
 [data-view="watch"] header { padding-block: 1.1rem 1.4rem; }
 [data-view="watch"] .status { order: 0; margin: .7rem 0 1.1rem; }
 [data-view="watch"] #summary { margin: 0; font-size: clamp(1.35rem, 1.1rem + 1.5vw, 2.3rem); line-height: 1.1; font-weight: 950; letter-spacing: -.03em; max-width: calc(100% - 28rem); }
@@ -287,7 +287,7 @@ textarea { width: 100%; resize: vertical; border: 2px solid #7f989d; border-radi
 }
 @media (max-width: 40rem) {
   header { padding-bottom: 1.6rem; }
-  h1 { max-width: 8ch; margin-top: 1rem; }
+  h1 { max-width: 7.5ch; min-height: 4em; margin-top: 1rem; }
   #wall { --w: min(9rem, 36vw); grid-template-columns: var(--w); top: 1.4rem; gap: .8rem; }
   .panel:nth-child(n+3) { display: none; }
   .panel { border-radius: 16px; }

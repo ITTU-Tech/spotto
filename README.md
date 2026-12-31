@@ -1,6 +1,6 @@
 # Spotto
 
-![Spotto, a 3D tarsier with big eyes, holding a search bar that says "Find the moment it was signed"](docs/images/hero.jpg)
+![Spotto, a 3D tarsier with very big eyes, looking over a ledge beside its name](docs/images/hero.jpg)
 
 **Spotto finds the answer inside a sign language video.** It is made for Deaf parents who use American Sign Language (ASL). You sign or type a question, and a health video opens at the second where the answer is signed, even when the video has no captions.
 
