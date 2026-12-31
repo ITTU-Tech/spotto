@@ -4,7 +4,7 @@ Spotto is one Node server and one page, with no packages. Read [README.md](READM
 
 ```
 npm start    # http://localhost:8080
-npm test     # needs no key and no internet
+npm test     # needs ffmpeg, but no key and no internet
 ```
 
 | To change | File | Tests |

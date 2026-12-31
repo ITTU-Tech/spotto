@@ -84,7 +84,7 @@ npm start
 
 Open http://localhost:8080. Searching and the 3D view work without a key. To sign a question or add a video, copy `.env.example` to `.env` and put in your own [Sign-Speak](https://docs.sign-speak.com) key. Adding a video also needs [ffmpeg](https://ffmpeg.org).
 
-To run the tests: `npm test`
+To run the tests: `npm test` (one of them needs ffmpeg)
 
 ## How it is built
 
