@@ -30,7 +30,7 @@ Your child is upset by what is on TV. You ask: **Should kids watch the news?**
 
 ![The real signer and the 3D figure making the same sign](docs/images/3d.jpg)
 
-No sign is made up: every movement is measured from the video. The real signer stays beside the figure, because the figure can miss a finger and its face is only simple.
+No sign is made up: the movement is measured from the video, and only gaps of up to half a second are filled in. The real signer stays beside the figure, because the figure can miss a finger and its face is only simple.
 
 **3. Know when there is no answer.** Ask how long to cook chicken, and Spotto says "No exact answer". It never shows the temperature for ground beef, because that would be wrong for chicken.
 
