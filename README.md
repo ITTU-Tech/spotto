@@ -6,6 +6,10 @@
 
 **Try it now: [spotto-88575947316.us-east1.run.app](https://spotto-88575947316.us-east1.run.app)** (nothing to install, no account)
 
+**Watch the film (2:03, with captions):**
+
+[![Watch the Spotto film on YouTube: Spotto, a 3D tarsier, beside the words Ask it in ASL](docs/images/video.jpg)](https://youtu.be/MaG0rFtWy6Q)
+
 [![Tests](https://github.com/ITTU-Tech/spotto/actions/workflows/tests.yml/badge.svg)](https://github.com/ITTU-Tech/spotto/actions/workflows/tests.yml)
 
 Made for the IRIS 5 Hackathon by [Sign-Speak](https://www.sign-speak.com/hackathon), started 31 December 2026. IRIS 5 is Sign-Speak's AI that turns signing into English.
@@ -65,7 +69,7 @@ On [the live site](https://spotto-88575947316.us-east1.run.app):
 | Check | Result |
 | --- | --- |
 | IRIS 5's lines against the captions of the USDA videos | 59 lines: **30 right, 22 partly right, 7 wrong**. We left out or corrected all 7 wrong ones |
-| A question signed by Sign-Speak's avatar, played into the live site's camera | Read exactly, and the right moment opened (one test) |
+| A question signed by Sign-Speak's avatar, played into the live site's camera | Read exactly in 2 of 3 tests. In the third, most of the hand movement was missing from the recording, and it read "How do you make this?" |
 | A 13-second video with a small signer in the corner, on the live site | Two correct lines (one test) |
 | Our 30 test questions | 28 give what we expect. We improved the search with these same questions |
 | The 3D figure's hands, measured again from mirrored pictures | The palm faced the wrong way in 9 of 818 hands |

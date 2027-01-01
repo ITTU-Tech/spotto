@@ -18,7 +18,7 @@ The five CDC videos have no captions, so nobody has checked those lines against 
 
 ## A signed question
 
-Sign-Speak's avatar signed "How do I wash my hands?", and we played that clip into the camera of the live site. IRIS 5 Glance returned exactly that sentence. This is one test, with an avatar. **A real person signing has not been tested.** An answer takes about 15 to 18 seconds.
+Sign-Speak's avatar signed "How do I wash my hands?", and we played that clip into the camera of the live site. IRIS 5 Glance returned exactly that sentence in 2 of 3 tests. In the third, our computer was busy and most of the hand movement was missing from the recording: it returned "How do you make this?". This is why Spotto shows you the English before it searches. All three tests used an avatar. **A real person signing has not been tested.** An answer takes about 15 to 18 seconds.
 
 ## Your own video
 
